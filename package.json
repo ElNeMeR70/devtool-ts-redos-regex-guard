@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-redos-regex-guard",
+  "version": "1.0.0",
+  "description": "Catastrophic Backtracking ReDoS Safety Scanner",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-redos-regex-guard": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-redos-regex-guard"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
